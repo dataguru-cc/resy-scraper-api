@@ -70,89 +70,102 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "id": 0,
-  "name": "string",
-  "url": "https://example.com/...",
-  "url_slug": "https://example.com/...",
-  "cuisine": "string",
-  "price_range": "string",
-  "price_range_level": 0,
-  "rating": 0.0,
-  "rating_count": 0,
-  "rating_scale": 0,
-  "description": "string",
-  "why_we_like_it": "string",
-  "tagline": "string",
-  "need_to_know": "string",
-  "from_the_venue": "string",
-  "large_party_message": "string",
+  "id": 85342,
+  "name": "Crazy Pizza",
+  "url": "https://resy.com/cities/new-york-ny/venues/crazy-pizza",
+  "url_slug": "crazy-pizza",
+  "cuisine": "Italian & Pizza",
+  "price_range": "$$",
+  "price_range_level": 2,
+  "rating": 4.22,
+  "rating_count": 602,
+  "rating_scale": 5,
+  "description": "Crazy Pizza brings its electrifying energy to SoHo, one of New York's most iconic neighborhoods. Here, Italian style meets entertainment, and pizza, thin, crispy, and spectacular, takes center stage in a truly unique experience.\n\nOpen every day, it's a go-to spot for a lively lunch, a gathering with friends, or a celebration worth remembering.\n\nEvery detail is designed to surprise: dynamic…",
+  "why_we_like_it": "Head here for dinner and a show … or a show with dinner? At Crazy Pizza, pizzaiolos spin enormous rounds of pie dough above their heads right in front of you. The spot boasts tons of locations across the world, but this marks the very first stateside outpost.",
+  "tagline": null,
+  "need_to_know": "Friday and Saturday reservations from 7:00 PM onward are limited to guests 21+ and up.",
+  "from_the_venue": null,
+  "large_party_message": "For parties of 9 and larger, we offer a limited number of large party tables each evening with a $100 prix-fixe menu. Reservations for large groups can be booked by emailing name@example.com.",
   "address": {
-    "full": "string",
-    "street": "string",
-    "street_2": "string",
-    "city": "string",
-    "region": "string",
-    "postal_code": "string",
-    "country": "string",
-    "country_code": "string",
+    "full": "218 Lafayette St., New York, NY 10012, United States",
+    "street": "218 Lafayette St.",
+    "street_2": null,
+    "city": "New York",
+    "region": "NY",
+    "postal_code": "10012",
+    "country": "United States",
+    "country_code": "US",
     "cross_streets": [
-      "string"
+      "Spring Street",
+      "Kenmare Street"
     ]
   },
-  "neighborhood": "string",
+  "neighborhood": "SoHo",
   "city": {
-    "code": "string",
-    "url_slug": "https://example.com/..."
+    "code": "ny",
+    "url_slug": "new-york-ny"
   },
-  "latitude": 0.0,
-  "longitude": 0.0,
-  "time_zone": "string",
+  "latitude": 40.722183,
+  "longitude": -73.997787,
+  "time_zone": "EST5EDT",
   "currency": "USD",
-  "phone": "string",
-  "website": "string",
-  "menu_url": "https://example.com/...",
+  "phone": "+1 555-0100",
+  "website": "https://crazypizza.com/new-york-city/",
+  "menu_url": null,
   "social": [
     {
-      "network": "string",
-      "handle": "string"
+      "network": "instagram",
+      "handle": "crazypizz.nyc"
     }
   ],
-  "min_party_size": 0,
-  "max_party_size": 0,
-  "restaurant_group": "string",
+  "min_party_size": 1,
+  "max_party_size": 8,
+  "restaurant_group": "Crazy Pizza",
   "collections": [
     {
-      "name": "string",
-      "description": "string"
+      "name": "New York’s Best Pizza Spots",
+      "description": "From wood-fired Neapolitan pies to old-school slice shops, here are some excellent places to eat pizza in the greater New York area."
+    },
+    {
+      "name": "Events",
+      "description": "A link to the events discovery page."
     }
   ],
-  "awards": [
-    "string"
-  ],
+  "awards": [],
   "links": [
     {
-      "label": "string",
-      "url": "https://example.com/..."
+      "label": "Gift Cards",
+      "url": "https://crazypizza.securetree.com/"
     }
   ],
   "images": [
-    "string"
+    "https://image.resy.com/3/003/2/85342/fad28cd7ad549bd07cf185f76827979920febf96/jpg",
+    "https://image.resy.com/3/003/2/85342/b89ff11d820284d3a718650a2ab3a35ec3669ec1/jpg",
+    "https://image.resy.com/3/003/2/85342/0d39f1a493a9a6aaf47aecb35ece36ece7172835/jpg",
+    "https://image.resy.com/3/003/2/85342/17390c821bc0d603cfd5ba5e49608e0c57a7e484/jpg",
+    "https://image.resy.com/3/003/2/85342/1d4b6f1c458438eff39782c3f1565f1cc0fb0893/jpg"
   ],
-  "reopen_date": "2026-01-01T12:00:00Z",
-  "is_active": false,
+  "reopen_date": null,
+  "is_active": true,
   "availability": {
-    "date": "2026-01-01T12:00:00Z",
-    "party_size": 0,
-    "status": "available",
-    "times_count": 0,
+    "date": "2026-12-15",
+    "party_size": 2,
     "times": [
       {
-        "time": "string",
-        "start": "string",
-        "end": "string",
-        "seating_type": "string"
+        "time": "12:00",
+        "start": "2026-12-15 12:00:00",
+        "end": "2026-12-15 13:30:00",
+        "seating_type": "Bar"
+      },
+      {
+        "time": "12:00",
+        "start": "2026-12-15 12:00:00",
+        "end": "2026-12-15 13:30:00",
+        "seating_type": "Dining Room"
       }
-    ]
+    ],
+    "times_count": 56,
+    "status": "available"
   },
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
@@ -200,59 +213,174 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "query": "string",
+  "query": "pizza",
   "city": {
-    "name": "string",
-    "code": "string",
-    "url_slug": "https://example.com/...",
-    "country_code": "string",
-    "time_zone": "string"
+    "name": "New York",
+    "code": "ny",
+    "url_slug": "new-york-ny",
+    "country_code": "US",
+    "time_zone": "EST5EDT"
   },
-  "date": "2026-01-01T12:00:00Z",
-  "party_size": 0,
-  "total_results": 0,
-  "results_count": 0,
+  "date": "2026-12-15",
+  "party_size": 2,
+  "total_results": 82,
+  "results_count": 20,
   "results": [
     {
-      "id": 0,
-      "name": "string",
-      "url": "https://example.com/...",
-      "url_slug": "https://example.com/...",
+      "id": 85342,
+      "name": "Crazy Pizza",
+      "url": "https://resy.com/cities/new-york-ny/venues/crazy-pizza",
+      "url_slug": "crazy-pizza",
       "cuisine": [
-        "string"
+        "Italian & Pizza"
       ],
-      "price_range": "string",
-      "price_range_level": 0,
-      "rating": 0.0,
-      "rating_count": 0,
-      "neighborhood": "string",
-      "locality": "string",
-      "region": "string",
-      "country": "string",
-      "city": "string",
-      "city_code": "string",
-      "latitude": 0.0,
-      "longitude": 0.0,
-      "distance_miles": 0.0,
-      "phone": "string",
+      "price_range": "$$",
+      "price_range_level": 2,
+      "rating": 4.22,
+      "rating_count": 602,
+      "neighborhood": "SoHo",
+      "locality": "New York",
+      "region": "NY",
+      "country": "United States",
+      "city": "New York",
+      "city_code": "ny",
+      "latitude": 40.722183,
+      "longitude": -73.997787,
+      "distance_miles": 0.78,
+      "phone": "+1 555-0100",
       "currency": "USD",
-      "max_party_size": 0,
-      "description": "string",
+      "max_party_size": 8,
+      "description": "Head here for dinner and a show … or a show with dinner? At Crazy Pizza, pizzaiolos spin enormous rounds of pie dough above their heads right in front of you. The spot boasts tons of locations across the world, but this marks the very first stateside outpost.",
       "collections": [
-        "string"
+        "New York’s Best Pizza Spots",
+        "Events"
       ],
       "images": [
-        "string"
+        "https://image.resy.com/3/003/2/85342/fad28cd7ad549bd07cf185f76827979920febf96/jpg/640x360",
+        "https://image.resy.com/3/003/2/85342/b89ff11d820284d3a718650a2ab3a35ec3669ec1/jpg/640x360",
+        "https://image.resy.com/3/003/2/85342/0d39f1a493a9a6aaf47aecb35ece36ece7172835/jpg/640x360",
+        "https://image.resy.com/3/003/2/85342/17390c821bc0d603cfd5ba5e49608e0c57a7e484/jpg/640x360",
+        "https://image.resy.com/3/003/2/85342/1d4b6f1c458438eff39782c3f1565f1cc0fb0893/jpg/640x360"
       ],
       "available_times": [
         {
-          "time": "string",
-          "start": "string",
-          "end": "string",
-          "seating_type": "string"
+          "time": "12:00",
+          "start": "2026-12-15 12:00:00",
+          "end": "2026-12-15 13:30:00",
+          "seating_type": "Bar"
+        },
+        {
+          "time": "12:00",
+          "start": "2026-12-15 12:00:00",
+          "end": "2026-12-15 13:30:00",
+          "seating_type": "Dining Room"
         }
       ],
-      "available_times_count": 0
+      "available_times_count": 56
+    },
+    {
+      "id": 97782,
+      "name": "Angelo's Pizza",
+      "url": "https://resy.com/cities/new-york-ny/venues/angelos-pizza",
+      "url_slug": "angelos-pizza",
+      "cuisine": [
+        "Italian & Pizza"
+      ],
+      "price_range": "$",
+      "price_range_level": 1,
+      "rating": 4.75,
+      "rating_count": 48,
+      "neighborhood": "Midtown",
+      "locality": "New York",
+      "region": "NY",
+      "country": "United States",
+      "city": "New York",
+      "city_code": "ny",
+      "latitude": 40.76402,
+      "longitude": -73.983322,
+      "distance_miles": 3.74,
+      "phone": "+1 555-0100",
+      "currency": "USD",
+      "max_party_size": 12,
+      "description": "Coal-oven pies take center stage at this Midtown pizzeria, ideal for a pre- or post-show meal.",
+      "collections": [
+        "Book Tonight",
+        "New on Resy"
+      ],
+      "images": [
+        "https://image.resy.com/3/003/2/97782/cf4346f56b939f12a479baf3bc933615e307e8ae/jpg/640x360",
+        "https://image.resy.com/3/003/2/97782/cf599e5fdd832060a50e0d1494c9b5932653c54a/jpg/640x360",
+        "https://image.resy.com/3/003/2/97782/224e81e3e3bc74b16d4416cfea6576c45e78ef43/jpg/640x360",
+        "https://image.resy.com/3/003/2/97782/fc648c25cc15c0baf61e444988727fb4e895f70c/jpg/640x360",
+        "https://image.resy.com/3/003/2/97782/a3a955f0efca1612fbb3ce26acde08b51c211f3f/jpg/640x360"
+      ],
+      "available_times": [
+        {
+          "time": "16:00",
+          "start": "2026-12-15 16:00:00",
+          "end": "2026-12-15 17:30:00",
+          "seating_type": "Dining Room"
+        },
+        {
+          "time": "16:15",
+          "start": "2026-12-15 16:15:00",
+          "end": "2026-12-15 17:45:00",
+          "seating_type": "Dining Room"
+        }
+      ],
+      "available_times_count": 43
+    },
+    {
+      "id": 59213,
+      "name": "Kesté Pizza & Vino",
+      "url": "https://resy.com/cities/new-york-ny/venues/keste-pizza-and-vino",
+      "url_slug": "keste-pizza-and-vino",
+      "cuisine": [
+        "Italian & Pizza"
+      ],
+      "price_range": "$",
+      "price_range_level": 1,
+      "rating": 4.68,
+      "rating_count": 1177,
+      "neighborhood": "New York",
+      "locality": "New York",
+      "region": "NY",
+      "country": "United States",
+      "city": "New York",
+      "city_code": "ny",
+      "latitude": 40.709951,
+      "longitude": -74.004969,
+      "distance_miles": 0.2,
+      "phone": "+1 555-0100",
+      "currency": "USD",
+      "max_party_size": 40,
+      "description": "In a city known for its pizzerias, Kesté stands out. Chef-proprietor Roberto Caporuscio studied pizza-making in Naples, opened his first Kesté (the name is Neapolitan dialect for “this is it”) in Manhattan in 2009, and is U.S. president of Italy’s Pizza Academy Foundation — which makes sure that pizza is made right around the world. All his pies (which include gluten-free options) are…",
+      "collections": [
+        "Where to Dine with a Crew in New York",
+        "New York’s Best Pizza Spots"
+      ],
+      "images": [
+        "https://image.resy.com/3/003/2/59213/cca4463bbfd3d8be49b8330f3464bbd61f063c75/jpg/640x360",
+        "https://image.resy.com/3/003/2/59213/e78a8180969a40eec01f9f7a492ddc98b3295d1f/jpg/640x360",
+        "https://image.resy.com/3/003/2/59213/0cbfc73ec969ee55dcd77987efb30f2ce0685eb1/jpg/640x360",
+        "https://image.resy.com/3/003/2/59213/a37979457ec6ffc23bddc446a362eed885e7f4a6/jpg/640x360",
+        "https://image.resy.com/3/003/2/59213/ca140d65877f3d58e7ff60f367489f55533998b3/jpg/640x360"
+      ],
+      "available_times": [
+        {
+          "time": "11:00",
+          "start": "2026-12-15 11:00:00",
+          "end": "2026-12-15 12:30:00",
+          "seating_type": "Dining Room"
+        },
+        {
+          "time": "11:00",
+          "start": "2026-12-15 11:00:00",
+          "end": "2026-12-15 12:30:00",
+          "seating_type": "Table"
+        }
+      ],
+      "available_times_count": 101
     }
   ],
   "_metadata": {
