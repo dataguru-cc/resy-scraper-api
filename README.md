@@ -45,7 +45,7 @@ Get a Resy restaurant from its URL, including cuisine, price band, rating, descr
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/resy/restaurants/details`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/resy-restaurant-details/
 - Documentation: https://dataguru.cc/documentation/resy-restaurant-details/
 
@@ -186,7 +186,7 @@ Search Resy restaurants in a city, optionally by cuisine, name or keyword, and g
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/resy/restaurants/search`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/resy-restaurant-search/
 - Documentation: https://dataguru.cc/documentation/resy-restaurant-search/
 
